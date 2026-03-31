@@ -1,0 +1,16 @@
+[project]
+name = "docker_workshop"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Ingrid Sollim"}
+]
+license = {text = "MIT"} # Or leave as "" but it's better to define it
+requires-python = ">=3.12" 
+dependencies = [
+    "streamlit (>=1.53.1,<2.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
